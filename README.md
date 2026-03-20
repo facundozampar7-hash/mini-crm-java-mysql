@@ -61,6 +61,6 @@ Ejecutar el archivo `mini\_crm.sql` para crear la base de datos y la tabla `clie
 
 
 \## Autor
-
+www.linkedin.com/in/facundo-zampar
 Facundo Zampar
 
